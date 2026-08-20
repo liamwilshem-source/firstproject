@@ -1,0 +1,13 @@
+{
+  "name": "liamwilshem/firstproject-php-exercises",
+  "description": "PHP practice exercises (self-contained in exercises/php)",
+  "require": {},
+  "require-dev": {
+    "phpunit/phpunit": "^9.6"
+  },
+  "autoload": {
+    "psr-4": { "Exercises\\": "src/" }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
